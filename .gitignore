@@ -1,0 +1,30 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.vite/
+
+# Separate sub-project repo (deployed independently to Charanpatnaik-dev/ironvault-gym)
+/IronValut/
+
+# Local QA / preview screenshots and scratch files
+/qa-*.png
+/preview-*.png
+/portfolio-*.png
+/_fix.py
+
+# Dependencies and generated files
+node_modules/
+dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Separate gym website
+/IronValut/
