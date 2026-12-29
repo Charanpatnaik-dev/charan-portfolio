@@ -127,8 +127,8 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Bean & Crumb',
     category: 'Cafe Website / Brand Presence',
     filterGroup: 'websites',
-    status: 'Concept Case Study',
-    statusNote: 'Concept case study showing brand direction and website structure for a local cafe.',
+    status: 'Live Demo',
+    statusNote: 'Live concept demo deployed on GitHub Pages, with case study notes on brand direction and website structure.',
     shortDescription:
       'A warm, modern cafe website concept designed to showcase menu, atmosphere, and visit details with clarity.',
     overview:
@@ -144,9 +144,9 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'Responsive UI'],
     image: beanCrumbImg,
     imageAlt: 'Bean and Crumb cafe website concept preview',
-    imageNote: 'Concept case study preview.',
-    liveUrl: '',
-    repoUrl: '',
+    imageNote: 'Live concept demo deployed on GitHub Pages.',
+    liveUrl: 'https://charanpatnaik-dev.github.io/Bean-and-crumb-cafe/',
+    repoUrl: 'https://github.com/Charanpatnaik-dev/Bean-and-crumb-cafe',
     relatedProjectType: 'Business Website Development',
     accent: '#D4A574',
   },

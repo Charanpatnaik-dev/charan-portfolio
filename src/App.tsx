@@ -67,7 +67,7 @@ export default function App() {
       <a href="#main-content" className="skip-link">Skip to content</a>
       <Navbar activeSection={activeSection} onNavigate={onNavigate} />
       <main id="main-content">
-        <Hero onNavigate={onNavigate} onOpenProject={setActiveProject} introStarted={introStarted} />
+        <Hero onNavigate={onNavigate} introStarted={introStarted} />
         <Work onOpenProject={setActiveProject} />
         <Services onSelectService={(t) => { setSelectedProjectType(t); setReferenceNote(''); setSelectionVersion((v) => v + 1); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} />
         <WhyWorkWithMe />

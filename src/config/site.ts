@@ -40,7 +40,7 @@ export const SITE_CONFIG = {
   socials: [
     { label: 'GitHub', url: 'https://github.com/Charanpatnaik-dev', key: 'github' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/charan-patnaik-pakki-b60474392/', key: 'linkedin' },
-    { label: 'Instagram', url: '', key: 'instagram' },
+    { label: 'Instagram', url: 'https://www.instagram.com/charanpatnaik.dev/', key: 'instagram' },
   ] as SocialLinkConfig[],
   media: {
     heroWorkspace: heroWorkspaceImg,
